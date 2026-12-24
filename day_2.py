@@ -45,8 +45,73 @@ a,b,c,d=10,4.58,'CODEGNAN',True
 print(a,b,c,d)
 #a,b,c,d=0,4.5,'codegnan',true#raises name error
 #print(d)
-'''
+
 a,b,c = 'legend',0,9
 print(a)
 #identifiers-->Names given to the varibles,functions,classes,modules....
 #they aslo follow the rules of varaibles...
+#literals -- these are the constants assigned to a variables
+name = 'legend'
+age =22
+price =88.1
+validation = True
+print (price)
+print (type(price)) #returns the datatype of an object
+print (type(validation))
+
+#puncutaors --  they help us in storing the data--- (), {},[]
+#()-- tupples
+#[]-- lists
+#{}-- distionaries and sets
+#tokens
+#operators --operators perform operations over operands
+# * , -, /, **,%(modules),//
+
+price = 1250
+discount = 0.10
+tax = 0.05
+bill =  (price -(price*discount))
+final_bill = bill + (bill*tax)
+print (final_bill)
+
+#datatypes -- built- in datatypes -- numeric datatypes,boolean datatype
+#Non type , sequences (collections)-- strings, lists,tuples,sets,distionarie:
+#(mapping)
+#python by default allows type (implicit)
+#integer -- fixed quantities 0-9 -- base10
+#numeric -- int , float , complex
+age = 22
+print (type(age))
+
+#float -- discount, price, measument, weight...
+discount = 0.5
+tempurature = 33.4
+pressure = 1.56
+rainfall = 12.5
+print (rainfall)
+print (type(rainfall))
+
+#complex -- real and imaginary
+# so i is not needed we use j
+data = 2+3j
+print (data)
+print(type(data))
+
+#boolean -- validations true/false
+valid = True
+print (valid)
+print(type(valid))
+'''
+#Typecasting -- converting one type to another type
+#int -- float , complex,bool
+#every build-in datatype is a built-in function..
+age = 9
+b = float(age)
+print (type(b))
+c = float()
+print(c)
+d= complex(age) #converting to complex type...
+print (d)
+e = bool(age) #bool(anything) --True , bool(nothing)-- false
+print(e)
+print(type(e))
